@@ -139,7 +139,7 @@ English ↔ Portuguese glossary and the release notes of every package.
 
 ## Quality
 
-- 1,798 automated tests across core, framework, database, lte and cli
+- More than 2,100 automated tests across core, framework, database, lte and cli
 - CI on SQLite, MySQL and PostgreSQL for every change
 - A nightly end-to-end run that installs the published packages from Packagist and drives a real server
 
