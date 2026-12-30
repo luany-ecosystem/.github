@@ -134,7 +134,7 @@ luany/luany (skeleton)
 
 ## Documentation
 
-**[docs.luany.dev](https://docs.luany.dev)** — 44 pages in English and Portuguese, learning paths, an
+**[docs.luany.dev](https://docs.luany.dev)** — more than 50 pages in English and Portuguese, learning paths, an
 English ↔ Portuguese glossary and the release notes of every package.
 
 ## Quality
