@@ -2,6 +2,8 @@
 
 **A PHP framework with an explicit request lifecycle and a compiled template engine — no hidden magic.**
 
+📘 **Documentation: [docs.luany.dev](https://docs.luany.dev)** — in English and Portuguese, with [learning paths](https://docs.luany.dev/en/learn).
+
 Designed for developers who value predictability, performance, and clean architecture, Luany removes hidden magic and embraces a transparent, compiler-first approach to building modern web applications.
 
 ---
@@ -51,11 +53,27 @@ Instead of interpreting templates and logic at runtime, Luany compiles them ahea
 | [luany/lte](https://github.com/luany-ecosystem/luany-lte) | Compiled template engine (`.lte` files) | [![v](https://img.shields.io/packagist/v/luany/lte)](https://packagist.org/packages/luany/lte) |
 | [luany/cli](https://github.com/luany-ecosystem/luany-cli) | Command-line tool, scaffolding, migrations, LDE | [![v](https://img.shields.io/packagist/v/luany/cli)](https://packagist.org/packages/luany/cli) |
 | [luany/luany](https://github.com/luany-ecosystem/luany) | Ready-to-use application skeleton | [![v](https://img.shields.io/packagist/v/luany/luany)](https://packagist.org/packages/luany/luany) |
+| [luany/starter](https://github.com/luany-ecosystem/luany-starter) | Starter kit in Portuguese: sign-up, login, password reset, profile | [![v](https://img.shields.io/packagist/v/luany/starter)](https://packagist.org/packages/luany/starter) |
+| [luany/pt](https://github.com/luany-ecosystem/luany-pt) | The framework API in Portuguese (`Rota`, `Modelo`, `vista()`…) | [![v](https://img.shields.io/packagist/v/luany/pt)](https://packagist.org/packages/luany/pt) |
+| [luany/lphp](https://github.com/luany-ecosystem/luany-lphp) | PHP in Portuguese (`.lphp` → `.php`) | [![v](https://img.shields.io/packagist/v/luany/lphp)](https://packagist.org/packages/luany/lphp) |
 
 ### Tooling
 
-- **[LTE for VS Code](https://github.com/luany-ecosystem/luany-lte-vscode)** — Syntax highlighting and tooling support for `.lte` template files.
-- **Benchmarks** and a **Starter kit** (auth, dashboard) are planned — not yet published.
+- **[LTE for VS Code](https://marketplace.visualstudio.com/items?itemName=luany.luany-lte)** — highlighting, snippets and errors in the editor for `.lte` templates (and `.lphp` files).
+- **`luany view:check`** — compiles every view in CI and annotates errors on the pull request.
+- **`luany ai:context`** — writes an `AGENTS.md` so coding agents know the project's conventions.
+
+---
+
+## Em português
+
+Luany is built in Angola, and Portuguese is a first-class language: the whole documentation is
+translated, `luany/pt` offers the API in Portuguese, LTE accepts Portuguese directives
+(`@se`, `@paracada`, `@secao`) and validation rules such as `obrigatorio` and `unico` always work.
+English works everywhere without any of it.
+
+> A documentação completa está em **[docs.luany.dev/pt](https://docs.luany.dev/pt)**, com
+> percursos de aprendizagem e um [glossário inglês ↔ português](https://docs.luany.dev/pt/glossary).
 
 ---
 
@@ -116,7 +134,14 @@ luany/luany (skeleton)
 
 ## Documentation
 
-[docs.luany.dev](https://docs.luany.dev) *(coming soon)*
+**[docs.luany.dev](https://docs.luany.dev)** — more than 50 pages in English and Portuguese, learning paths, an
+English ↔ Portuguese glossary and the release notes of every package.
+
+## Quality
+
+- More than 2,100 automated tests across core, framework, database, lte and cli
+- CI on SQLite, MySQL and PostgreSQL for every change
+- A nightly end-to-end run that installs the published packages from Packagist and drives a real server
 
 ---
 
