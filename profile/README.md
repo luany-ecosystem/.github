@@ -55,7 +55,7 @@ Instead of interpreting templates and logic at runtime, Luany compiles them ahea
 | [luany/luany](https://github.com/luany-ecosystem/luany) | Ready-to-use application skeleton | [![v](https://img.shields.io/packagist/v/luany/luany)](https://packagist.org/packages/luany/luany) |
 | [luany/starter](https://github.com/luany-ecosystem/luany-starter) | Starter kit in Portuguese: sign-up, login, password reset, profile | [![v](https://img.shields.io/packagist/v/luany/starter)](https://packagist.org/packages/luany/starter) |
 | [luany/pt](https://github.com/luany-ecosystem/luany-pt) | The framework API in Portuguese (`Rota`, `Modelo`, `vista()`…) | [![v](https://img.shields.io/packagist/v/luany/pt)](https://packagist.org/packages/luany/pt) |
-| [luany/lphp](https://github.com/luany-ecosystem/luany-lphp) | PHP in Portuguese (`.lphp` → `.php`), experimental | [![v](https://img.shields.io/packagist/v/luany/lphp)](https://packagist.org/packages/luany/lphp) |
+| [luany/lphp](https://github.com/luany-ecosystem/luany-lphp) | PHP in Portuguese (`.lphp` → `.php`) | [![v](https://img.shields.io/packagist/v/luany/lphp)](https://packagist.org/packages/luany/lphp) |
 
 ### Tooling
 
